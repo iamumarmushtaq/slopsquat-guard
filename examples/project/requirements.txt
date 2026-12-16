@@ -1,0 +1,5 @@
+# Some lines an AI added
+requests==2.32.3
+pdfplumber>=0.11
+reqeusts
+flask-login-secure-pro==1.0.2

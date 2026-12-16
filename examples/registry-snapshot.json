@@ -1,0 +1,63 @@
+{
+  "_note": "Saved registry answers so the demo and tests work without internet. Names missing here count as not existing. The made-up packages (slack-sdk-helpers, flask-login-secure-pro) are demo data, not real packages.",
+  "pypi": {
+    "requests": {
+      "name": "requests",
+      "first_published": "2011-02-14T00:00:00Z",
+      "releases": 157,
+      "weekly_downloads": null,
+      "summary": "Python HTTP for Humans."
+    },
+    "pdfplumber": {
+      "name": "pdfplumber",
+      "first_published": "2016-01-11T00:00:00Z",
+      "releases": 75,
+      "weekly_downloads": null,
+      "summary": "Plumb a PDF for detailed information"
+    },
+    "slack-sdk-helpers": {
+      "name": "slack-sdk-helpers",
+      "first_published": "2026-12-09T08:00:00Z",
+      "releases": 1,
+      "weekly_downloads": null,
+      "summary": ""
+    },
+    "flask-login-secure-pro": {
+      "name": "flask-login-secure-pro",
+      "first_published": "2026-09-20T00:00:00Z",
+      "releases": 1,
+      "weekly_downloads": null,
+      "summary": ""
+    }
+  },
+  "npm": {
+    "express": {
+      "name": "express",
+      "first_published": "2010-12-29T19:38:25Z",
+      "releases": 280,
+      "weekly_downloads": 40000000,
+      "summary": "Fast, unopinionated, minimalist web framework"
+    },
+    "axios": {
+      "name": "axios",
+      "first_published": "2014-08-29T23:08:36Z",
+      "releases": 110,
+      "weekly_downloads": 60000000,
+      "summary": "Promise based HTTP client"
+    },
+    "lodash": {
+      "name": "lodash",
+      "first_published": "2012-04-23T16:37:12Z",
+      "releases": 115,
+      "weekly_downloads": 55000000,
+      "summary": "Lodash modular utilities."
+    },
+    "expresss": {
+      "name": "expresss",
+      "first_published": "2016-08-15T18:34:04Z",
+      "releases": 1,
+      "weekly_downloads": null,
+      "summary": ""
+    }
+  }
+}

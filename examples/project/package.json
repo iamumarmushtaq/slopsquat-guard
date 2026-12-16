@@ -1,0 +1,9 @@
+{
+  "name": "demo-app",
+  "dependencies": {
+    "express": "^4.21.0",
+    "lodash": "^4.17.21",
+    "react-tooltip-pro-max": "^0.0.3"
+  },
+  "devDependencies": { "local-lib": "file:../local-lib" }
+}
